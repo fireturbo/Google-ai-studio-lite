@@ -1,0 +1,8 @@
+{
+  "appId": "com.aistudio.litehub",
+  "appName": "AI Studio Lite",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

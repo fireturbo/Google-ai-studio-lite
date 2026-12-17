@@ -1,0 +1,6 @@
+{
+  "name": "AI Studio Lite Hub",
+  "description": "Google AI Studio client with all essential features and bandwidth-saving mode (no preview).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
